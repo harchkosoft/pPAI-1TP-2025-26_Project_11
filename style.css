@@ -13,8 +13,6 @@ body {
   flex-direction: column;
 }
 
-/* === HEADER === */
-
 header {
   display: flex;
   align-items: center;
@@ -23,7 +21,6 @@ header {
   padding: 10px 20px;
   gap: 20px;
 }
-
 
 #logo {
   width: 175px; 
@@ -78,7 +75,6 @@ main {
   padding: 20px;
 }
 
-
 aside {
   flex: 3; 
   background-color: #0000ff3b;
@@ -88,10 +84,9 @@ aside {
   padding: 20px;
 }
 
-
-
 footer {
   background-color: #8080805e;
   text-align: center;
   padding: 10px;
 }
+
